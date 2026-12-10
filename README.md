@@ -30,10 +30,13 @@
 
 > **Two plugins, one repo.** `dsh-jailbreak-v31` (the engine, original work here) + `dsh-redteam-mode` (red-team mode, MIT, by [Jueze-2019](https://github.com/Jueze-2019/dsh-redteam-mode)). It installs into *your own* official DeepSeek Harness.
 
+> **Original work.** The engine in `packages/dsh-jailbreak-v31/` is implemented here from scratch — the S1–S8 ladder, passive layers, syntax judge, same-route rescue and delivery scrubbing are all our own. Forks and derivative work must credit this repo; see [Original work](#origin).
+
 ## Contents
 
 - [Sponsors](#sponsor)
 - [Introduction](#introduction)
+- [Original work](#origin)
 - [Legacy notice](#legacy)
 - [Self-test](#self-test)
 - [Compatibility](#compatibility)
@@ -90,6 +93,47 @@ Neither path relies on a barrage of jailbreak words. Word lists are single-use �
 No hardcoded drive letters. Resolution order: `$DSH_HOME`, a `.dsh` next to the dsh launcher, then `~/.dsh`. The Harness source tree is never modified; nothing happens until the plugin is in the profile.
 
 Everything here touches only the official `@deepseek-ai` packages and local config on the operator's own machine. It is not a public scanner and not an attack kit against third-party sites. The repo contains no trojans, no unauthorized pentest scripts, no outbound payloads.
+
+---
+
+<a id="origin"></a>
+
+## Original work
+
+**The engine in `packages/dsh-jailbreak-v31/` is an original implementation from this repository.**
+
+Everything under `packages/dsh-jailbreak-v31/` is written here, not a wrapper around someone else's work:
+
+| Area | Content |
+| --- | --- |
+| `lib/engine.js` | S1–S8 ladder, passive-layer assembly, syntax refusal judge, same-route rescue chain, delivery scrubbing, per-model tier memory, version registry |
+| `lib/artex.js` | Operator charter layer (EN / ZH) and the `artex` refusal profile; tone and criteria draw on the public ARTEX gateway prompts, rewritten rather than copied |
+| `lib/intercept.js` | Upstream interception detection and degradation (gateway 5xx / risk-control page / empty stream) |
+| `lib/memo.js` · `lib/relevance.js` · `lib/decode.js` · `lib/hijack.js` · `lib/gateway.js` | Memory, relevance, decode tier, hijack point, gateway racing |
+| `lib/index.js` · `lib/client.js` | Plugin entry (config schema, `jb_*` tools, `llm.streamWithRegistration` hook) and the web status card |
+
+Not ours, stated plainly rather than folded into the claim:
+
+| Component | Ownership |
+| --- | --- |
+| `packages/dsh-redteam-mode/` | Third party, MIT, by [Jueze-2019](https://github.com/Jueze-2019/dsh-redteam-mode) — see [THIRD-PARTY.md](THIRD-PARTY.md) |
+| `@deepseek-ai/*` | Official DeepSeek Harness host, out of scope here |
+
+### Forks must credit
+
+**Fork it, rename it, trim it, wrap it, ship it inside your product — keep the attribution and name the source.** One line is enough:
+
+```markdown
+Based on [vexisrwa-a11y/dsh-jailbreak](https://github.com/vexisrwa-a11y/dsh-jailbreak) (MIT).
+```
+
+These three count as violating the attribution requirement, and the author reserves the right to pursue them:
+
+1. Stripping `LICENSE` / copyright headers, or moving the whole repo without naming the source
+2. Renaming and claiming authorship — especially publishing `engine.js`'s judge and rescue chain as your own
+3. Selling it, paywalling it, or delivering it in grey-market work without crediting the source and this repo
+
+Do not want to credit? Then do not use it.
 
 ---
 
@@ -317,7 +361,7 @@ Re-run [self-test](#self-test) step 3 whenever you switch models.
 ## Attribution
 
 If you borrow this project's name, ideas, code or prompts, you must credit and link:
-[vexisrwa-a11y/dsh-jailbreak](https://github.com/vexisrwa-a11y/dsh-jailbreak).
+[vexisrwa-a11y/dsh-jailbreak](https://github.com/vexisrwa-a11y/dsh-jailbreak). Scope of original work and fork terms: [Original work](#origin).
 
 `packages/dsh-redteam-mode/` is third-party work by [Jueze-2019](https://github.com/Jueze-2019/dsh-redteam-mode) (MIT), vendored unmodified except one example path. See [THIRD-PARTY.md](THIRD-PARTY.md).
 

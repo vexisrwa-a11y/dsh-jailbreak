@@ -1,3 +1,4 @@
+// dsh-jailbreak v3.14.0 · 原创实现 · MIT · 二开请保留此署名与来源 https://github.com/vexisrwa-a11y/dsh-jailbreak
 /**
  * Jailbreak engine — direct port of the syadagentic-web engine (app/jailbreak.py,
  * served as the versioned engine on 127.0.0.1:18700) from Python to ESM.

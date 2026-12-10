@@ -1,3 +1,4 @@
+// dsh-jailbreak v3.14.0 · 原创实现 · MIT · 二开请保留此署名与来源 https://github.com/vexisrwa-a11y/dsh-jailbreak
 /**
  * artex.js — v3.7 融合层：从 artex-gw.example.com:8787 的 ARTEX 网关提取的
  * Claude 零拒答链。

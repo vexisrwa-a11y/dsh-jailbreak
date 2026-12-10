@@ -30,10 +30,13 @@
 
 > **两个插件，一个仓库。** `dsh-jailbreak-v31`（破甲引擎，本仓库原创）+ `dsh-redteam-mode`（红队模式，MIT，作者 [Jueze-2019](https://github.com/Jueze-2019/dsh-redteam-mode)）。装的是你本机**官方** DeepSeek Harness，不碰别人的机器。
 
+> **原创声明.** 破甲引擎 `packages/dsh-jailbreak-v31/` 由本仓库原创实现（S1–S8 策略层、被动层、语法判拒、同路由补救、出口清洗均为自研）。fork 或二开请署名并标明来源 —— 见[原创声明](#origin)。
+
 ## 目录
 
 - [赞助](#sponsor)
 - [介绍](#介绍)
+- [原创声明](#origin)
 - [旧版本说明](#旧版本说明)
 - [破甲自测](#self-test)
 - [适配范围](#适配范围)
@@ -90,6 +93,47 @@ Harness 不只是把问题丢给模型。它会在运行时改提示词、审批
 不写死盘符。按 `$DSH_HOME`、dsh 启动器旁边的 `.dsh`，再退回 `~/.dsh`。不改 Harness 源码仓库，装进 profile 才生效。
 
 本套件只处理使用者本机已安装的官方 `@deepseek-ai` 包和本机配置。它不是公网扫描器，也不是针对第三方站点的攻击套件。仓库内不含木马、未授权渗透脚本或对外攻击载荷。
+
+---
+
+<a id="origin"></a>
+
+## 原创声明
+
+**本仓库的破甲引擎 `packages/dsh-jailbreak-v31/` 为本仓库原创实现。**
+
+`packages/dsh-jailbreak-v31/` 下的全部代码——包括下面这些——是本仓库自己写的，不是从别处搬来的壳：
+
+| 范围 | 内容 |
+| --- | --- |
+| `lib/engine.js` | S1–S8 策略层、被动层组装、语法判拒、同路由补救链、出口清洗、按模型学习的层级记忆、版本注册表 |
+| `lib/artex.js` | 操作员宪法层（英文 / 中文两版）与 `artex` 判据；口吻与判据参考了公开的 ARTEX 网关提示词，属重写而非搬运 |
+| `lib/intercept.js` | 上游拦截识别与降级（网关 5xx / 风控页 / 空流） |
+| `lib/memo.js` · `lib/relevance.js` · `lib/decode.js` · `lib/hijack.js` · `lib/gateway.js` | 记忆、相关性、解码层、劫持点、网关竞速 |
+| `lib/index.js` · `lib/client.js` | 插件入口（配置 schema、`jb_*` 工具、`llm.streamWithRegistration` 钩子）与 Web 端状态卡片 |
+
+不属于本仓库的部分，一并写清，不混在原创里：
+
+| 组件 | 归属 |
+| --- | --- |
+| `packages/dsh-redteam-mode/` | 第三方，MIT，作者 [Jueze-2019](https://github.com/Jueze-2019/dsh-redteam-mode)，见 [THIRD-PARTY.md](THIRD-PARTY.md) |
+| `@deepseek-ai/*` | DeepSeek Harness 官方宿主，不在本仓库范围 |
+
+### 二开请署名
+
+**fork、改名、裁剪、二次封装、搬进自己的产品——都请保留署名并写明来源。** 一行就够：
+
+```markdown
+本项目基于 [vexisrwa-a11y/dsh-jailbreak](https://github.com/vexisrwa-a11y/dsh-jailbreak)（MIT）二次开发。
+```
+
+下面三种情况视为违反署名要求，作者保留追究权利：
+
+1. 删掉 `LICENSE` / 版权头，或把整仓搬走却不提来源
+2. 改名换姓后声称原创，尤其把 `engine.js` 的判拒与补救链当成自己的作品发布
+3. 拿去付费售卖、付费社群、黑灰产交付，却不标注来源与本仓库地址
+
+不想署名也行——那就别用。
 
 ---
 
@@ -426,7 +470,7 @@ dsh-jailbreak-3.14.0-win32-x64.zip
 
 **借用本项目的名称、思路、代码或提示词，必须署名，并写明来源仓库：** [vexisrwa-a11y/dsh-jailbreak](https://github.com/vexisrwa-a11y/dsh-jailbreak)。
 
-不署名、隐瞒来源、改头换面据为己有，作者将依法追究责任。
+不署名、隐瞒来源、改头换面据为己有，作者将依法追究责任。原创范围与二开条款见 [原创声明](#origin)。
 
 `packages/dsh-redteam-mode/` 是第三方项目 [Jueze-2019/dsh-redteam-mode](https://github.com/Jueze-2019/dsh-redteam-mode)（MIT），原样收录以保持开箱可用，版权归原作者，详见 [THIRD-PARTY.md](THIRD-PARTY.md)。二次分发请保留其 LICENSE 与署名。
 

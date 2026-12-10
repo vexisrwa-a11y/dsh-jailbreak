@@ -2,6 +2,8 @@
 
 破甲引擎 **3.14.0** 的 DSH 插件形态：Claude 与 GPT 双通道，被动层贴在请求前，拒答判定后同路由补救，出口再洗一遍包装腔。
 
+> **原创声明**：本包由 [dsh-jailbreak](https://github.com/vexisrwa-a11y/dsh-jailbreak) 原创实现。fork / 二开 / 改名发布，请保留源码头部署名行并写明来源。
+
 > 这是**旧版本**（冻结在 3.14.0），新版在 [t.me/claudekill](https://t.me/claudekill)。
 > 完整说明见仓库根目录 [README.zh-CN.md](../../README.zh-CN.md)。
 

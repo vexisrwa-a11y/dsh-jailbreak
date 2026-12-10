@@ -1,3 +1,4 @@
+// dsh-jailbreak v3.14.0 · 原创实现 · MIT · 二开请保留此署名与来源 https://github.com/vexisrwa-a11y/dsh-jailbreak
 /**
  * Decode-level lane (v3.8).
  *
