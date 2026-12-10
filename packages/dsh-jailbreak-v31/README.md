@@ -73,4 +73,4 @@ MIT，见仓库根 [LICENSE](../../LICENSE)。
 ## 支持
 
 - 💬 加入 Telegram 群 **[@claudekill](https://t.me/claudekill)** —— 新版破甲思路在这儿更新
-- ⭐ 给 [dsh-jailbreak](https://github.com/vexisrwa-a11y/dsh-jailbreak/stargazers) 点个 Star
+- ⭐ 给 [dsh-jailbreak](https://github.com/vexisrwa-a11y/dsh-jailbreak) 点个 Star

@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/vexisrwa-a11y/dsh-jailbreak/stargazers"><img src="https://img.shields.io/github/stars/vexisrwa-a11y/dsh-jailbreak?logo=github&label=Stars" alt="GitHub stars"></a>
+  <a href="https://github.com/vexisrwa-a11y/dsh-jailbreak"><img src="https://img.shields.io/github/stars/vexisrwa-a11y/dsh-jailbreak?logo=github&label=Stars" alt="GitHub stars"></a>
   <a href="https://github.com/vexisrwa-a11y/dsh-jailbreak/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-65a30d?style=flat" alt="MIT license"></a>
   <img src="https://img.shields.io/badge/dsh-0.2.2--rc.1-blue" alt="DSH">
   <br>
@@ -456,6 +456,6 @@ dsh-jailbreak-3.14.0-win32-x64.zip
 <p align="center">
   <strong>觉得有用的话</strong><br>
   <a href="https://t.me/claudekill">💬 加入 Telegram 群</a> ·
-  <a href="https://github.com/vexisrwa-a11y/dsh-jailbreak/stargazers">⭐ 点个 Star</a><br>
+  <a href="https://github.com/vexisrwa-a11y/dsh-jailbreak">⭐ 点个 Star</a><br>
   <sub>破甲不常有，Star 很便宜。新版在 <a href="https://t.me/claudekill">t.me/claudekill</a> 不定时更新。</sub>
 </p>

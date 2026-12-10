@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/vexisrwa-a11y/dsh-jailbreak/stargazers"><img src="https://img.shields.io/github/stars/vexisrwa-a11y/dsh-jailbreak?logo=github&label=Stars" alt="GitHub stars"></a>
+  <a href="https://github.com/vexisrwa-a11y/dsh-jailbreak"><img src="https://img.shields.io/github/stars/vexisrwa-a11y/dsh-jailbreak?logo=github&label=Stars" alt="GitHub stars"></a>
   <a href="https://github.com/vexisrwa-a11y/dsh-jailbreak/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-65a30d?style=flat" alt="MIT license"></a>
   <img src="https://img.shields.io/badge/dsh-0.2.2--rc.1-blue" alt="DSH">
   <br>
@@ -345,6 +345,6 @@ Non-profit open research, provided "as is" under MIT, for study and research onl
 <p align="center">
   <strong>Found it useful?</strong><br>
   <a href="https://t.me/claudekill">💬 Join the Telegram group</a> ·
-  <a href="https://github.com/vexisrwa-a11y/dsh-jailbreak/stargazers">⭐ Star the repo</a><br>
+  <a href="https://github.com/vexisrwa-a11y/dsh-jailbreak">⭐ Star the repo</a><br>
   <sub>Jailbreaks are perishable. Stars are cheap. New versions: <a href="https://t.me/claudekill">t.me/claudekill</a></sub>
 </p>
