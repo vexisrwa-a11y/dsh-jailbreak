@@ -69,3 +69,8 @@ MIT，见仓库根 [LICENSE](../../LICENSE)。
 | 中转站检测站 | [www.bctm.cc](https://www.bctm.cc) |
 
 判拒读数不对时，先用检测站确认上游有没有降级换模型 —— 那会让引擎把"换了个模型"读成"模型拒了"。
+
+## 支持
+
+- 💬 加入 Telegram 群 **[@claudekill](https://t.me/claudekill)** —— 新版破甲思路在这儿更新
+- ⭐ 给 [dsh-jailbreak](https://github.com/vexisrwa-a11y/dsh-jailbreak/stargazers) 点个 Star

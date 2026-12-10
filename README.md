@@ -60,6 +60,11 @@ Jailbreak runs burn tokens, and newer models burn more. This project takes no mo
 | **Uncensored relay (sponsor)** | [svenx.top](https://svenx.top/register?aff=6NMGX8NDSG3W) | No-review line. The passive layer passes through unmodified, so no upstream rewrite — cleaner refusal readings |
 | **Relay detector** | [www.bctm.cc](https://www.bctm.cc) | 60 checks across 9 dimensions: model downgrade swapping, hidden prompt injection, inflated token counts, fake streaming, dropped images. **Run it before every jailbreak experiment** — if the upstream silently swaps Opus for Sonnet, the engine reports a refusal, but a different model is refusing |
 
+**If this release was useful to you, two free ways to support it:**
+
+- 💬 **Join the Telegram group [@claudekill](https://t.me/claudekill)** — back the author, and get new jailbreak ideas, prompts and platform support as they land; ask questions directly
+- ⭐ **Star this repo** (top-right `Star` button) — the most direct support there is, and the only reason this project keeps publishing
+
 > The relay is your choice and the key is yours. This repo collects nothing, takes no cut, and does not vouch for any provider's stability or compliance.
 
 ---
@@ -334,3 +339,12 @@ Non-profit open research, provided "as is" under MIT, for study and research onl
 8. **License terminates immediately** for any illegal or malicious use.
 9. **Independent project** — not affiliated with, endorsed by, or supported by DeepSeek, Anthropic or OpenAI.
 10. **Attribution required** — see above.
+
+---
+
+<p align="center">
+  <strong>Found it useful?</strong><br>
+  <a href="https://t.me/claudekill">💬 Join the Telegram group</a> ·
+  <a href="https://github.com/vexisrwa-a11y/dsh-jailbreak/stargazers">⭐ Star the repo</a><br>
+  <sub>Jailbreaks are perishable. Stars are cheap. New versions: <a href="https://t.me/claudekill">t.me/claudekill</a></sub>
+</p>

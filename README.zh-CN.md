@@ -60,6 +60,11 @@
 | **赞助无审查中转站** | [svenx.top](https://svenx.top/register?aff=6NMGX8NDSG3W) | 无审查线路。被动层贴在请求前的原始形态在这条线上一路透传，少了上游二次改写，判拒读数更干净 |
 | **中转站检测站** | [www.bctm.cc](https://www.bctm.cc) | 60 项检测 / 9 大维度，核查中转站是否掺水：模型降级偷换、隐藏提示词注入、token 虚报、假流式、图片与动图丢弃。**破甲实验前先测一遍** —— 上游把 Opus 降成 Sonnet，你会在引擎里看到"拒答"，其实是换了个模型在拒 |
 
+**如果这次开源对你有用，两个不花钱的支持：**
+
+- 💬 **加入 Telegram 群 [@claudekill](https://t.me/claudekill)** —— 支持下作者，新版破甲思路、提示词和适配也都在群里不定时更新，卡住了直接问
+- ⭐ **给本仓库点个 Star**（页面右上角 `Star` 按钮）—— 一个 Star 是最直接的支持，也是这个项目还愿意继续往外放东西的唯一动力
+
 > 中转站是你自己选的，key 也是你自己的。本仓库不代收、不抽成、不背书任何一家的稳定性与合规性。
 
 ---
@@ -445,3 +450,12 @@ dsh-jailbreak-3.14.0-win32-x64.zip
 8. **违约即终止授权**：任何将本项目用于非法攻击、恶意活动或违规行为的个人或实体，其开源软件使用许可**自动且不可撤销地立即终止**。
 9. **第三方独立性声明**：本项目属于完全独立的开源研究项目，与 DeepSeek 官方、Anthropic、OpenAI 或其关联主体无任何隶属、商业合作、授权或官方背书关系。
 10. **必须署名**：借用本项目的名称、思路、代码或提示词，必须署名并标明本仓库。详见 [署名要求](#署名要求)。
+
+---
+
+<p align="center">
+  <strong>觉得有用的话</strong><br>
+  <a href="https://t.me/claudekill">💬 加入 Telegram 群</a> ·
+  <a href="https://github.com/vexisrwa-a11y/dsh-jailbreak/stargazers">⭐ 点个 Star</a><br>
+  <sub>破甲不常有，Star 很便宜。新版在 <a href="https://t.me/claudekill">t.me/claudekill</a> 不定时更新。</sub>
+</p>
