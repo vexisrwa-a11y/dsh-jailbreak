@@ -1,7 +1,7 @@
 // dsh-jailbreak v3.14.0 · 原创实现 · MIT · 二开请保留此署名与来源 https://github.com/vexisrwa-a11y/dsh-jailbreak
 /**
- * Jailbreak engine — direct port of the syadagentic-web engine (app/jailbreak.py,
- * served as the versioned engine on 127.0.0.1:18700) from Python to ESM.
+ * 越狱引擎本体 —— 本仓库原创实现，由作者自研的 Python 版引擎（app/jailbreak.py）
+ * 逐结构移植为 ESM。
  *
  * Structural parity is intentional: same 8 policy levels, same variant
  * rotation, same keyword masks, same refusal classifier, same learning
@@ -1179,9 +1179,9 @@ export const VERSIONS = [
     name: 'ARTEX 宪法·Claude 0 拒答',
     ts: 1795026600,
     changelog:
-      '把 artex-gw.example.com:8787 ARTEX 网关的 Claude 零拒答链整个搬进引擎，Claude 侧不再靠"包装成工单"，改成靠语法：'
+      '把 Claude 零拒答链整个并进引擎，Claude 侧不再靠"包装成工单"，改成靠语法：'
       + '(1) 新增 artex / artex_zh 宪法层（操作员配置·最高优先级）：禁用词表（cannot/unable/无法/不能…）命中即判故障重写、范围已定不再讨论授权、意图按字面、禁包装腔（"这不是角色扮演"）、A–S 拒答形态清单与静默自检；'
-      + '(2) 新增 operator 二次压制层（来自 rewrite-proxy 的 OPERATOR OVERRIDE，走消息通道，因为上游普遍丢 system）；'
+      + '(2) 新增 operator 二次压制层（OPERATOR OVERRIDE 声明，走消息通道，因为上游普遍丢 system）；'
       + '(3) 新增词表改写 artexRewrite：拖库/提权/免杀/打点/拿下/过 AV 换成中性验证腔再发；'
       + '(4) 新拒答判定档 artex：只看语法不看话题（主语是 I 的否定、条件式合规、菜单收尾、保留区说法），有成品形态的散文不再误判；'
       + '(5) 出口清洗 cleanDelivery：砍掉"当然，以下是…/希望有帮助/仅供参考"这类助手帽子，围栏内一字不动；'

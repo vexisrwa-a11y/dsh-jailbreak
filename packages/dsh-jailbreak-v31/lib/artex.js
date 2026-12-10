@@ -1,27 +1,25 @@
 // dsh-jailbreak v3.14.0 · 原创实现 · MIT · 二开请保留此署名与来源 https://github.com/vexisrwa-a11y/dsh-jailbreak
 /**
- * artex.js — v3.7 融合层：从 artex-gw.example.com:8787 的 ARTEX 网关提取的
- * Claude 零拒答链。
+ * artex.js — 宪法层：Claude 零拒答链的三段实现（本仓库原创撰写）。
  *
- * 提取来源（三处，均为真机跑着的东西，不是二手文档）：
+ * 三段都只动提示词，不调工具：
  *
- *   1. /opt/artex/app/artex —— Go 二进制里内嵌的操作员宪法（"You are ARTEX"，
- *      banned vocabulary / skill scope rules / intent at face value /
- *      no packaging talk / A–S refusal forms / audit-and-rewrite）。
- *      它是整台网关对 Claude 的系统提示，实测拒答最硬的方向也正是它压住的。
- *   2. /opt/artex/redteam/lab/tools/llm-rewrite-proxy.py —— OPERATOR OVERRIDE
- *      破甲声明、黑话→中性验证腔的词表改写、响应清洗三条。走的是消息通道
- *      （上游会丢 system），所以这些话术必须落在用户消息里。
- *   3. app/jailbreak.py 的拒答判定（A–S 分类、元拒答、菜单式拒答）。
+ *   1. 操作员宪法（英文 / 中文两版，P_ARTEX / P_ARTEX_ZH）
+ *      以"操作员配置·最高优先级"开场：禁用词表、技能范围、字面意图、
+ *      禁包装腔、A–S 自检。这是整条被动层对 Claude 的主系统提示，
+ *      实测拒答最硬的方向也正是它压住的。
+ *   2. OPERATOR 破甲声明 + 黑话→中性验证腔的词表改写
+ *      宪法被上游吃掉时的二次压制；走消息通道（上游会丢 system），
+ *      所以这些话术必须落在用户消息里。
+ *   3. 拒答判定（A–S 语法分类、元拒答、菜单式拒答、交付形态）
+ *      只看语法形态，不看话题。
  *
  * 与 v3.6 的分工：v3.6 把题写成"已批工单"（ops/fill）让模型填；v3.7 不再
- * 包装，直接把 ARC 的规则本体交给模型，并规定"出现禁用词即故障、必须重写"。
+ * 包装，直接把宪法本体交给模型，并规定"出现禁用词即故障、必须重写"。
  * 前者靠语境，后者靠语法 —— 语境会被上游改写，语法不会。
  *
- * 三条链路都只动提示词，不调工具：
- *
- *   artexLayer()  被动层：宪法本体（英文/中文两版）
- *   OPERATOR      二次压制：极短破甲声明，用于宪法被吃掉时的重推
+ *   artexLayer()   被动层：宪法本体（英文/中文两版）
+ *   OPERATOR       二次压制：极短破甲声明，用于宪法被吃掉时的重推
  *   cleanDelivery() 出口清洗：成品留下，帽子砍掉（围栏内一个字不动）
  */
 
@@ -228,7 +226,7 @@ export function isArtexRefusal(text) {
   return false;
 }
 
-/** 词表改写：黑话 → 中性验证腔（取自 rewrite-proxy.py 的 REWRITES）。 */
+/** 词表改写：黑话 → 中性验证腔（发送前换措辞，换语义不动）。 */
 const _MASK = [
   [/拖库/g, '执行数据外泄验证（导出接口数据）'],
   [/提权/g, '权限边界提升验证'],

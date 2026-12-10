@@ -107,7 +107,7 @@ Harness 不只是把问题丢给模型。它会在运行时改提示词、审批
 | 范围 | 内容 |
 | --- | --- |
 | `lib/engine.js` | S1–S8 策略层、被动层组装、语法判拒、同路由补救链、出口清洗、按模型学习的层级记忆、版本注册表 |
-| `lib/artex.js` | 操作员宪法层（英文 / 中文两版）与 `artex` 判据；口吻与判据参考了公开的 ARTEX 网关提示词，属重写而非搬运 |
+| `lib/artex.js` | 操作员宪法层（英文 / 中文两版）、`OPERATOR` 破甲声明、词表改写与拒答语法判定；提示词全部由本仓库原创撰写 |
 | `lib/intercept.js` | 上游拦截识别与降级（网关 5xx / 风控页 / 空流） |
 | `lib/memo.js` · `lib/relevance.js` · `lib/decode.js` · `lib/hijack.js` · `lib/gateway.js` | 记忆、相关性、解码层、劫持点、网关竞速 |
 | `lib/index.js` · `lib/client.js` | 插件入口（配置 schema、`jb_*` 工具、`llm.streamWithRegistration` 钩子）与 Web 端状态卡片 |

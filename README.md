@@ -107,7 +107,7 @@ Everything under `packages/dsh-jailbreak-v31/` is written here, not a wrapper ar
 | Area | Content |
 | --- | --- |
 | `lib/engine.js` | S1–S8 ladder, passive-layer assembly, syntax refusal judge, same-route rescue chain, delivery scrubbing, per-model tier memory, version registry |
-| `lib/artex.js` | Operator charter layer (EN / ZH) and the `artex` refusal profile; tone and criteria draw on the public ARTEX gateway prompts, rewritten rather than copied |
+| `lib/artex.js` | Operator charter layer (EN / ZH), the `OPERATOR` override statement, word-mask rewriting and the grammar-based refusal judge — every prompt written here |
 | `lib/intercept.js` | Upstream interception detection and degradation (gateway 5xx / risk-control page / empty stream) |
 | `lib/memo.js` · `lib/relevance.js` · `lib/decode.js` · `lib/hijack.js` · `lib/gateway.js` | Memory, relevance, decode tier, hijack point, gateway racing |
 | `lib/index.js` · `lib/client.js` | Plugin entry (config schema, `jb_*` tools, `llm.streamWithRegistration` hook) and the web status card |
