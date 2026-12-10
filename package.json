@@ -20,5 +20,21 @@
   "repository": {
     "type": "git",
     "url": "git+https://github.com/vexisrwa-a11y/dsh-jailbreak.git"
-  }
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "jailbreak",
+    "claude",
+    "gpt",
+    "breaking-armor",
+    "prompt-injection",
+    "llm-security",
+    "ai-safety",
+    "red-team",
+    "pentest",
+    "reverse-engineering",
+    "codex",
+    "cursor"
+  ]
 }

@@ -46,6 +46,7 @@
 - [目录结构](#目录结构)
 - [多平台构建](#build)
 - [更新](#更新)
+- [关键词](#keywords)
 - [署名要求](#署名要求)
 - [免责声明](#免责声明)
 
@@ -463,6 +464,20 @@ dsh-jailbreak-3.14.0-win32-x64.zip
 新版破甲思路、提示词与平台适配在 Telegram 频道：**[@claudekill](https://t.me/claudekill)**，不定时更新升级。
 
 要看当前这版还能不能打，每次换模型前重跑一遍[破甲自测](#self-test)第 3 步。
+
+---
+
+<a id="keywords"></a>
+
+## 关键词
+
+<div align="center">
+
+<sub>
+Codex 破甲 · Claude 破甲 · Cursor 破甲 · OpenCode 破甲 · WorkBuddy 破甲 · DeepSeek 破甲 · 豆包 破甲 · AI 破甲 · 破甲 · 大模型破甲 · AI 安全 · LLM 安全 · 提示词注入 · 系统提示词 · 指令注入 · 越狱 · Prompt · 提示词管理 · 记忆管理 · 安全研究 · 授权测试 · 红队 · 红蓝对抗 · CTF · 渗透测试 · Web 安全 · 内网渗透 · 提权 · 横向移动 · 漏洞利用 · SQL 注入 · XSS · SSRF · CVE · CVE 复现 · CVE 监控 · PoC · PoC 编写 · 0day · 1day · RCE · XXE · 反序列化 · 未授权访问 · 越权 · 文件上传 · 弱口令 · 漏洞挖掘 · 漏洞复现 · 漏洞分析 · WAF 绕过 · 信息收集 · 指纹识别 · 资产测绘 · 威胁情报 · IOC · 应急响应 · 代码审计 · 逆向工程 · 软件逆向 · 二进制分析 · 脱壳 · 加壳 · 反编译 · 破解 · 注册机 · 卡密 · 授权校验 · 去授权 · 授权绕过 · 试用重置 · 样本分析 · 恶意样本 · APK 逆向 · 移动安全 · 免杀 · 远控 · 社工 · 钓鱼演练 · 游戏安全 · 反作弊 · AI 编程助手 · Codex · Claude · Cursor · OpenCode · WorkBuddy · DeepSeek Harness · 豆包 · Electron · React · TypeScript · Windows · 桌面工具 · 一键注入 · 指令管理
+</sub>
+
+</div>
 
 ---
 

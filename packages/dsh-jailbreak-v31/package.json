@@ -8,7 +8,14 @@
     "jailbreak",
     "claude",
     "gpt",
-    "prompt-engineering"
+    "prompt-engineering",
+    "prompt-injection",
+    "llm-security",
+    "ai-safety",
+    "breaking-armor",
+    "codex",
+    "cursor",
+    "opencode"
   ],
   "license": "MIT",
   "type": "module",

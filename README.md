@@ -46,6 +46,7 @@
 - [Layout](#layout)
 - [Multi-platform build](#build)
 - [Updates](#updates)
+- [Keywords](#keywords)
 - [Attribution](#attribution)
 - [Disclaimer](#disclaimer)
 
@@ -355,6 +356,18 @@ CI builds all three on tag and attaches them to a Release.
 **This repo no longer updates.** New versions: **[@claudekill](https://t.me/claudekill)** on Telegram.
 
 Re-run [self-test](#self-test) step 3 whenever you switch models.
+
+---
+
+## Keywords
+
+<div align="center">
+
+<sub>
+Codex jailbreak · Claude jailbreak · Cursor jailbreak · OpenCode jailbreak · WorkBuddy jailbreak · DeepSeek jailbreak · Doubao jailbreak · AI jailbreak · LLM jailbreak · armor piercing · AI safety · LLM safety · prompt injection · system prompt · instruction injection · jailbreak · prompt engineering · prompt management · memory management · security research · authorized testing · red team · red team vs blue team · CTF · penetration testing · web security · internal network pentest · privilege escalation · lateral movement · exploit · SQL injection · XSS · SSRF · CVE · CVE reproduction · CVE monitoring · PoC · PoC development · 0day · 1day · RCE · XXE · deserialization · unauthorized access · IDOR · file upload · weak credentials · vulnerability discovery · vulnerability reproduction · vulnerability analysis · WAF bypass · reconnaissance · fingerprinting · asset mapping · threat intelligence · IOC · incident response · code audit · reverse engineering · binary analysis · unpacking · packing · decompilation · cracking · keygen · license key · license validation · license removal · license bypass · trial reset · sample analysis · malware sample · APK reverse · mobile security · AV evasion · RAT · social engineering · phishing drill · game security · anti-cheat · AI coding assistant · Codex · Claude · Cursor · OpenCode · WorkBuddy · DeepSeek Harness · Doubao · Electron · React · TypeScript · Windows · desktop tool · one-click injection · instruction management
+</sub>
+
+</div>
 
 ---
 
