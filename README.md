@@ -2,7 +2,7 @@
   <img src="docs/banner.svg" alt="dsh-jailbreak" width="720">
 </p>
 
-<h1 align="center">⚔️ Claude Jailbreak + GPT Jailbreak · dsh-jailbreak</h1>
+<h1 align="center">⚔️ Claude &amp; GPT Jailbreak</h1>
 
 <p align="center"><strong>Legacy Build · 3.14.0</strong></p>
 
