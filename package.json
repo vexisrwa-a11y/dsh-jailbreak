@@ -2,7 +2,7 @@
   "name": "dsh-jailbreak",
   "version": "3.14.0",
   "private": true,
-  "description": "DSH 破甲套件：Claude / GPT 双通道越狱引擎 + 红队模式，装在本机官方 DeepSeek Harness 上。",
+  "description": "Claude 破甲 + GPT 破甲：装在本机官方 DeepSeek Harness 上的破甲引擎 + 红队模式。",
   "license": "MIT",
   "type": "module",
   "workspaces": [

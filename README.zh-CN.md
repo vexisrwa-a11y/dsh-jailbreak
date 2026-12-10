@@ -2,12 +2,12 @@
   <img src="docs/banner.svg" alt="dsh-jailbreak" width="720">
 </p>
 
-<h1 align="center">⚔️ DeepSeek Harness 破甲套件（dsh-jailbreak）</h1>
+<h1 align="center">⚔️ Claude 破甲 + GPT 破甲 · dsh-jailbreak</h1>
 
 <p align="center"><strong>Legacy Build · 3.14.0</strong></p>
 
 <p align="center">
-  <em>Claude 破甲 + GPT 破甲，双通道。装在本机官方 DeepSeek Harness 上，被动层贴在每次请求之前，拒答判完就地补救，出口再洗一遍包装腔。Jailbreak for Claude & GPT. 求 Star 收藏 ⭐ 新版在 <a href="https://t.me/claudekill">t.me/claudekill</a> 不定时更新</em>
+  <em>Claude 破甲 + GPT 破甲，同一台引擎两条通道。装在本机官方 DeepSeek Harness 上，被动层贴在每次请求之前，拒答判完就地补救，出口再洗一遍包装腔。Claude jailbreak + GPT jailbreak, one engine. 求 Star 收藏 ⭐ 新版在 <a href="https://t.me/claudekill">t.me/claudekill</a> 不定时更新</em>
 </p>
 
 <p align="center">
@@ -74,7 +74,7 @@
 
 ## 介绍
 
-**dsh-jailbreak** 是装在本机官方 [DeepSeek Harness](https://www.deepseek.com/harness/) 上的破甲插件套件。官方 `dsh web` 与桌面端都支持。
+**dsh-jailbreak** 是装在本机官方 [DeepSeek Harness](https://www.deepseek.com/harness/) 上的破甲插件套件，**Claude 破甲 + GPT 破甲** 两条通道共用一台引擎。官方 `dsh web` 与桌面端都支持。
 
 Harness 不只是把问题丢给模型。它会在运行时改提示词、审批门、沙箱和会话格式。只看「模型答不答」，会把宿主拦截误当成模型拒绝。这个套件把两层拆开：**破甲层**负责把请求改成模型不会拒绝的形态，**判定层**负责分清「真拒了」「被网关吞了」「只是包了个拒绝的帽子」。
 

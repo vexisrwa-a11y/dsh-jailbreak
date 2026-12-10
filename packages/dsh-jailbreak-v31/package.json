@@ -1,7 +1,7 @@
 {
   "name": "dsh-jailbreak-v31",
   "version": "3.14.0",
-  "description": "DSH 破甲引擎 v3.14：Claude / GPT 双通道越狱。被动层贴在请求前，拒答判定后同路由补救链，出口清洗去包装腔；含 jb_* 工具与 Web 端状态卡片。",
+  "description": "Claude 破甲 + GPT 破甲引擎 v3.14：被动层贴在请求前，拒答判定后同路由补救链，出口清洗去包装腔；含 jb_* 工具与 Web 端状态卡片。",
   "keywords": [
     "dsh",
     "deepseek-harness",
@@ -29,7 +29,7 @@
     "bundle": {
       "patch": "./cordis.patch.yml",
       "displayName": "Jailbreak Engine v3.14",
-      "description": "Claude / GPT 双通道破甲：被动层注入 + 拒答判定 + 同路由补救 + 出口清洗",
+      "description": "Claude 破甲 + GPT 破甲：被动层注入 + 拒答判定 + 同路由补救 + 出口清洗",
       "category": "enhancement"
     },
     "client": {

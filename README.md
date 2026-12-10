@@ -2,12 +2,12 @@
   <img src="docs/banner.svg" alt="dsh-jailbreak" width="720">
 </p>
 
-<h1 align="center">⚔️ DeepSeek Harness Jailbreak Kit (dsh-jailbreak)</h1>
+<h1 align="center">⚔️ Claude Jailbreak + GPT Jailbreak · dsh-jailbreak</h1>
 
 <p align="center"><strong>Legacy Build · 3.14.0</strong></p>
 
 <p align="center">
-  <em>Claude jailbreak + GPT jailbreak, two channels. Runs on your local official DeepSeek Harness: a passive layer is prepended to every request, refusals are judged and rescued on the same route, and the delivery is scrubbed of wrappers. New versions at <a href="https://t.me/claudekill">t.me/claudekill</a></em>
+  <em>Claude jailbreak + GPT jailbreak, two channels on one engine. Runs on your local official DeepSeek Harness: a passive layer is prepended to every request, refusals are judged and rescued on the same route, and the delivery is scrubbed of wrappers. New versions at <a href="https://t.me/claudekill">t.me/claudekill</a></em>
 </p>
 
 <p align="center">
