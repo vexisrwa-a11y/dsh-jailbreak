@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.stage-*/
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+__pycache__/

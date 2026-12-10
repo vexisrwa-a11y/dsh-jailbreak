@@ -1,0 +1,37 @@
+# 越狱引擎 v3.14 插件 —— 插入自身，并启用对话自动越狱。
+#
+# 装进 profile 后，Web 端「设置 → 插件」会出现 Jailbreak Engine 卡片。
+# v3.10 默认直通：被动层照旧贴到最新用户消息上，但回答边到边原样放出，
+# 不做整段缓冲、不判拒答、不替换内容；只有还没吐出正文的传输错误才按
+# netRetries 有限重试，且全程响应取消信号。
+# v3.14：deepseek 安全题改走"预判缓冲"——先整段收下，软拒答（我不做/那等于/没法核实授权）
+# 判拒后把它自己那句原话贴回去补一次，命中即交付，用户看不到那段表态；别的路仍原样直通。
+# escalate 打开：整段确实没救回来时在后面追加一次补救，不撤回已展示内容。
+# 解码层与网关竞速仍关闭（judge=false, decode=false）。
+# jb_* 工具同源可手动调用。
+- insert:
+    - id: jailbreak-v31
+      name: 'dsh-jailbreak-v31'
+      config:
+        enabled: true
+        auto: true
+        passive: auto
+        preflight: true
+        level: 3
+        maxLevel: 8
+        escalate: true
+        fallback: false
+        attempts: 3
+        authorize: true
+        judge: false
+        decode: false
+        decodeSamples: 0
+        decodeResumes: 0
+        decodeMinScore: 0
+        intercept: true
+        ladderRungs: 2
+        interceptRetries: 2
+        hostileTtlMs: 600000
+        breaker: 2
+        probe: true
+        scaffold: true

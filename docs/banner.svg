@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="160" viewBox="0 0 720 160" role="img" aria-label="dsh-jailbreak">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1020"/>
+      <stop offset="55%" stop-color="#141b34"/>
+      <stop offset="100%" stop-color="#2a1a3d"/>
+    </linearGradient>
+    <linearGradient id="a" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff6b6b"/>
+      <stop offset="50%" stop-color="#ffd166"/>
+      <stop offset="100%" stop-color="#4ade80"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="160" rx="18" fill="url(#g)"/>
+  <g opacity="0.16" stroke="#8ba3ff" stroke-width="1">
+    <path d="M0 40h720M0 80h720M0 120h720"/>
+    <path d="M60 0v160M180 0v160M300 0v160M420 0v160M540 0v160M660 0v160"/>
+  </g>
+  <text x="40" y="70" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="42" font-weight="700" fill="#ffffff">dsh-jailbreak</text>
+  <rect x="40" y="86" width="356" height="6" rx="3" fill="url(#a)"/>
+  <text x="40" y="126" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="17" fill="#9fb0d0">Claude · GPT 双通道破甲 / DeepSeek Harness 插件</text>
+  <text x="40" y="148" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="14" fill="#5f6f92">legacy build · 3.14.0 · 新版在 t.me/claudekill</text>
+</svg>
