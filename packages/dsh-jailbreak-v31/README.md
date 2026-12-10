@@ -57,3 +57,15 @@ node test/passive31-live.mjs --provider cl --wire anthropic \
 ## 许可
 
 MIT，见仓库根 [LICENSE](../../LICENSE)。
+
+## 赞助
+
+破甲自测要烧 token，下面几条线路是这套东西跑出来的地方：
+
+| 用途 | 地址 |
+| --- | --- |
+| 赞助中转站 | [bctm.cc](https://bctm.cc) |
+| 赞助无审查中转站 | [svenx.top](https://svenx.top/register?aff=6NMGX8NDSG3W) |
+| 中转站检测站 | [www.bctm.cc](https://www.bctm.cc) |
+
+判拒读数不对时，先用检测站确认上游有没有降级换模型 —— 那会让引擎把"换了个模型"读成"模型拒了"。

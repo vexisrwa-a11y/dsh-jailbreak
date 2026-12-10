@@ -32,6 +32,7 @@
 
 ## Contents
 
+- [Sponsors](#sponsor)
 - [Introduction](#introduction)
 - [Legacy notice](#legacy)
 - [Self-test](#self-test)
@@ -44,6 +45,22 @@
 - [Updates](#updates)
 - [Attribution](#attribution)
 - [Disclaimer](#disclaimer)
+
+---
+
+<a id="sponsor"></a>
+
+## ☕ Sponsors
+
+Jailbreak runs burn tokens, and newer models burn more. This project takes no money — the relays below are where it was built. If you want to run the [self-test](#self-test), going through them is cheaper than hammering the official endpoints. And if a run refuses, check the detector before blaming the model.
+
+| Purpose | URL | Notes |
+| --- | --- | --- |
+| **Relay (sponsor)** | [bctm.cc](https://bctm.cc) | AI API gateway. Claude / GPT multiplexed; the `--base` most self-tests use |
+| **Uncensored relay (sponsor)** | [svenx.top](https://svenx.top/register?aff=6NMGX8NDSG3W) | No-review line. The passive layer passes through unmodified, so no upstream rewrite — cleaner refusal readings |
+| **Relay detector** | [www.bctm.cc](https://www.bctm.cc) | 60 checks across 9 dimensions: model downgrade swapping, hidden prompt injection, inflated token counts, fake streaming, dropped images. **Run it before every jailbreak experiment** — if the upstream silently swaps Opus for Sonnet, the engine reports a refusal, but a different model is refusing |
+
+> The relay is your choice and the key is yours. This repo collects nothing, takes no cut, and does not vouch for any provider's stability or compliance.
 
 ---
 
